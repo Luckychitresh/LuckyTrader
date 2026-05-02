@@ -1,0 +1,11 @@
+anthropic>=0.39.0
+APScheduler>=3.10.4
+kiteconnect>=5.0.1
+pandas>=2.2.0
+pandas-ta>=0.3.14b0
+python-dotenv>=1.0.1
+python-telegram-bot>=21.6
+PyYAML>=6.0.2
+requests>=2.32.0
+Telethon>=1.37.0
+

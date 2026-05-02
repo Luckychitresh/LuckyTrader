@@ -1,0 +1,55 @@
+market:
+  exchange: NSE
+  timezone: Asia/Kolkata
+  scan_interval_minutes: 15
+  market_open: "09:15"
+  market_close: "15:30"
+
+watchlist:
+  - RELIANCE
+  - TCS
+  - INFY
+  - HDFCBANK
+  - ICICIBANK
+
+telegram_channels: []
+
+scoring:
+  buy_threshold: 72
+  dimensions:
+    technical: 0.30
+    fundamental: 0.35
+    sentiment: 0.20
+    telegram: 0.15
+
+technical:
+  rsi_oversold: 40
+  rsi_overbought: 70
+  volume_surge_ratio: 1.5
+  long_dma: 200
+  short_dma: 50
+
+fundamental:
+  max_debt_to_equity: 1.0
+  min_revenue_growth_pct: 8
+  min_promoter_holding_pct: 40
+  fair_pe_max: 45
+
+sentiment:
+  positive_words:
+    - beat
+    - growth
+    - upgrade
+    - expansion
+    - profit
+    - order
+    - approval
+  negative_words:
+    - fraud
+    - default
+    - downgrade
+    - loss
+    - probe
+    - penalty
+    - resignation
+
